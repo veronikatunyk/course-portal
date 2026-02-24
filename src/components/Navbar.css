@@ -1,6 +1,6 @@
 /* Add a black background color to the top navigation */
 .navbar {
-  background-color: #333;
+  background-color: #3D5F82;
   display: flex;
   align-items: center;
   padding: 0 20px;
@@ -26,12 +26,12 @@ color: #f2f2f2;
 
 /* Change the color of links on hover */
 .navbar a:hover {
-  background-color: #333;
+  background-color: #3D5F82;
   color: white;
 }
 
 /* Add a color to the active/current link */
 .navbar a.active {
-  background-color: #333;
+  background-color: #3D5F82;
   color: white;
 }
