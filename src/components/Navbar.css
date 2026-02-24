@@ -1,6 +1,6 @@
 /* Add a black background color to the top navigation */
 .navbar {
-  background-color: #3D5F82;
+  background-color: white;
   display: flex;
   align-items: center;
   padding: 0 20px;
@@ -18,7 +18,7 @@
 
 /* Style the links inside the navigation bar */
 .navbar a {
-color: #f2f2f2;
+color: #4d4d4d;
   padding: 58px 13px;
   text-decoration: none;
   font-size: 18px;
@@ -26,12 +26,12 @@ color: #f2f2f2;
 
 /* Change the color of links on hover */
 .navbar a:hover {
-  background-color: #3D5F82;
-  color: white;
+  background-color: white;
+  color: #4d4d4d;
 }
 
 /* Add a color to the active/current link */
 .navbar a.active {
-  background-color: #3D5F82;
-  color: white;
+  background-color: white;
+  color: #4d4d4d;
 }
