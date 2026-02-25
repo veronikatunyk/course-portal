@@ -11,8 +11,8 @@
 }
 
 .logo {
-  height: 100px;
-  width: 100px;
+  height: 130px;
+  width: 130px;
   max-width: 10%;
   max-height: 10%;
   margin-right: 30px;
@@ -22,10 +22,11 @@
 
 /* Style the links inside the navigation bar */
 .navbar a {
-color: #4d4d4d;
+color: rgb(80, 43, 48);
   padding: 58px 13px;
   text-decoration: none;
   font-size: 18px;
+  font-weight: 500;
 }
 
 /* Change the color of links on hover */
