@@ -6,13 +6,17 @@ import Navbar from './components/Navbar';
 
 function App() {
   return (
-    <>
+ <>
 
     <Navbar />
-    <main style = {{ padding: "16px" }}>
+    <div className="container">
+      <main style = {{ padding: "16px" }}>
       <h2>Home Page</h2>
       <p>Home page content goes here.</p>
-    </main>    
+    </main>  
+
+    </div>
+      
     
     </>
 
