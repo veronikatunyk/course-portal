@@ -3,40 +3,72 @@
   background-color: white;
   display: flex;
   align-items: center;
-  padding: 0 20px;
+  padding: 0 30px;
 
   position: sticky;
   top: 0;
   z-index: 1000;
 }
 
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Website logo */
 .logo {
-  height: 130px;
-  width: 130px;
-  max-width: 10%;
-  max-height: 10%;
-  margin-right: 30px;
+  height: 100px;          
+  width: auto;           
+  max-width: none;       
+  max-height: none;
 }
 
 
 
 /* Style the links inside the navigation bar */
-.navbar a {
-color: rgb(80, 43, 48);
-  padding: 58px 13px;
+.nav-links a {
+  color: #502b30;
+  padding: 58px 13px;  
   text-decoration: none;
   font-size: 18px;
   font-weight: 500;
 }
 
-/* Change the color of links on hover */
-.navbar a:hover {
-  background-color: white;
-  color: #4d4d4d;
+
+/* Links */
+.nav-links {
+  display: flex;
+  gap: 20px;
 }
+
 
 /* Add a color to the active/current link */
 .navbar a.active {
   background-color: white;
   color: #4d4d4d;
+}
+
+
+
+/* Login button */
+.login-button {
+
+  background-color: rgb(80, 43, 48);
+  color: white !important;
+  padding: 6px 14px;    
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 16px;
+  text-decoration: none;
+
+  margin-left: auto;
+  margin-right: 850px;
+  line-height: 2;        
+  display: inline-flex; 
+  align-items: center;
+}
+
+.login-button:hover {
+  background-color: #038a57;
 }
