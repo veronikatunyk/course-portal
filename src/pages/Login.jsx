@@ -7,18 +7,14 @@ export default function Login() {
     <div className="login-page">
 
         <div className="background-container">
+  
+          <div className="login-card">
+            
 
-
-
-
-
-                  <div className="login-card">
-
-        {/* Colored container for Title + Image*/}
-        <div className="login-container">
-
+          {/* Colored container for Title + Image*/}
+          <div className="login-container">
+            
             <img src={logo} alt="Logo" className="login-logo" />
-
             <p className="login-logo-text">
                 Course Portal
             </p>
@@ -29,49 +25,44 @@ export default function Login() {
          </p>
          <p>New accounts will be verified within 1 business day.</p>
 
-
             <h2 className="login-title">Login</h2>
            
-
-
-        
-       
             {/* Username + Password Fields  */}
 
-        <form className="login-form">
-          <input
-            type="text"
-            placeholder="Username"
-            className="login-input"
-            required
-          />
+            <form className="login-form">
+              <input
+                type="text"
+                placeholder="Username"
+                className="login-input"
+                required
+              />
 
-          <input
-            type="password"
-            placeholder="Password"
-            className="login-input"
-            required
-          />
+              <input
+                type="password"
+                placeholder="Password"
+                className="login-input"
+                required
+              />
 
-          <div className="login-options">
 
-            {/* Remember me  */}
-            <label className="remember-me">
-                <input type="checkbox" />
-                Remember me
+
+              <div className="login-options">
+
+              {/* Remember me  */}
+              <label className="remember-me">
+                  <input type="checkbox" />
+                  Remember me
+                  </label>
+
+                {/* Reset Password  */}
+                <label type="button" className="forgot-link">
+                    Forgot Password?
                 </label>
 
-
-            {/* Reset Password  */}
-            <label type="button" className="forgot-link">
-                Forgot Password?
-            </label>
-
-            </div>
+              </div>
 
 
-          
-
+              {/* Login Button  */}
 
           <button type="button" className="login-submit">
             Sign In
@@ -85,13 +76,6 @@ export default function Login() {
           </Link>
         </p>
       </div>
-
-
-
-
-
-
-
 
 
 
