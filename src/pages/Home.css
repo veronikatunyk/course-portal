@@ -1,11 +1,7 @@
-.App {
-  text-align: center;
+.container-home {
+  background: hotpink !important;
+  min-height: 100vh;
+  padding: 24px;
 }
-
-.container {
-  background: #f76cc4;
-  min-height: 1000px;
-}
-
 
 
