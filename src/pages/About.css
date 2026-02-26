@@ -1,0 +1,49 @@
+
+.about-page {
+  min-height: 50vh;
+  background-color: #f6c46d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+
+.about-container {
+  max-width: 900px;
+  text-align: center;
+  color: white;
+}
+
+/* Title */
+.about-title {
+  font-size: 48px;
+  margin-bottom: 40px;
+  text-align: left; 
+}
+
+/* Core Values */
+.core-values {
+  font-size: 48px;
+  margin-bottom: 40px;
+  text-align: center; 
+
+}
+
+
+
+/* Paragraph  */
+.about-text {
+  font-size: 20px;
+  line-height: 1.6;
+  text-align: left; 
+
+}
+
+/* Other content container  */
+.about-content-continer {
+
+  padding: 60px 20px;
+  background: white;
+  padding-bottom: 400px;
+}
