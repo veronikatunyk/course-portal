@@ -1,7 +1,69 @@
-.container-home {
-  background: hotpink !important;
+.home-hero {
   min-height: 100vh;
-  padding: 24px;
+  background-color: #e1d3b6; 
+  display: flex;
+  align-items: center;
+  padding: 0 80px;
 }
 
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
 
+.hero-left {
+  flex: 1;
+  color: white;
+}
+
+.hero-left h1 {
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.hero-subtext {
+  font-size: 20px;
+  max-width: 500px;
+  margin-bottom: 32px;
+  line-height: 1.5;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.button-left {
+  background-color: #ffffff;
+  color: #061a33;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button-right {
+  background-color: #ffffff;
+  color: #061a33;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.cooking-right img {
+  max-width: 100%;
+  height: auto;
+}
