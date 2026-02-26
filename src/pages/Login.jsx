@@ -34,10 +34,9 @@ export default function Login() {
            
 
 
-
-
         
        
+            {/* Username + Password Fields  */}
 
         <form className="login-form">
           <input
@@ -54,7 +53,26 @@ export default function Login() {
             required
           />
 
-          {/* no functionality yet; prevents page refresh */}
+          <div className="login-options">
+
+            {/* Remember me  */}
+            <label className="remember-me">
+                <input type="checkbox" />
+                Remember me
+                </label>
+
+
+            {/* Reset Password  */}
+            <label type="button" className="forgot-link">
+                Forgot Password?
+            </label>
+
+            </div>
+
+
+          
+
+
           <button type="button" className="login-submit">
             Sign In
           </button>
