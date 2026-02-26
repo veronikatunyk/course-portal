@@ -61,9 +61,9 @@ export default function Login() {
         </form>
 
         <p className="login-footer">
-          Don't have an account?{" "}
+          New to our platform?{" "}
           <Link to="/register" className="login-link">
-            Create one.
+            Create an account.
           </Link>
         </p>
       </div>
