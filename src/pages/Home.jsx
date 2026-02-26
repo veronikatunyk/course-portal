@@ -1,9 +1,14 @@
 import './Home.css';
 import cooking from '../assets/cooking.png'; 
+import Footer from "../components/Footer";
 
 export default function Home() {
   return (
-    <div className="home-hero">
+
+
+    <>
+
+     <div className="home-hero">
       <div className="hero-content">
         <div className="hero-left">
           <h1>
@@ -26,5 +31,18 @@ export default function Home() {
 
       </div>
     </div>
+
+    <div className="home-content-continer "></div>
+
+    <Footer />
+    
+    
+    </>
+
+
+
+
+
+   
   );
 }

@@ -63,7 +63,13 @@
   justify-content: center;
 }
 
-.cooking-right img {
+.cooking-right {
   max-width: 100%;
   height: auto;
+}
+
+.home-content-continer {
+
+  padding: 300px 20px;
+  background: white;
 }
