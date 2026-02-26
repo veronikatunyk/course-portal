@@ -8,6 +8,7 @@ export default function Footer() {
         <h2 className="footer-title">Subscribe to Our Newsletter</h2>
 
         <div className="footer-subscribe">
+            
           <input
             type="text"
             placeholder="Enter your email"
@@ -17,6 +18,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-columns">
+
           <div>
             <h4>Products</h4>
             <p>Cooking Pro</p>
@@ -34,6 +36,7 @@ export default function Footer() {
           </div>
 
           <div>
+
             <h4>Support</h4>
             <p>Contact Us</p>
           </div>
