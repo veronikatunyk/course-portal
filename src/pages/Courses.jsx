@@ -1,4 +1,4 @@
-import './Home.css';
+import './Courses.css';
 
 export default function Courses() {
   return (

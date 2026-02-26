@@ -29,10 +29,11 @@
 /* Style the links inside the navigation bar */
 .nav-links a {
   color: #502b30;
-  padding: 58px 13px;  
-  text-decoration: none;
   font-size: 18px;
   font-weight: 500;
+  padding: 58px 13px;  
+  text-decoration: none;
+
 }
 
 
